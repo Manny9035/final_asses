@@ -55,7 +55,7 @@ const ProfileScreen = () => {
     }
 
     try {
-      // Update in Firestore
+      
       const userRef = doc(db, 'users', user.uid);
       await updateDoc(userRef, {
         name: name,
@@ -146,7 +146,7 @@ const ProfileScreen = () => {
         )}
       </View>
 
-      {/* My Bookings */}
+      {}
       <View style={styles.bookingsSection}>
         <Text style={styles.sectionTitle}>My Bookings</Text>
         
@@ -193,7 +193,7 @@ const ProfileScreen = () => {
         )}
       </View>
 
-      {/* Logout Button */}
+      {}
       <TouchableOpacity style={styles.logoutButton} onPress={handleLogout}>
         <Text style={styles.logoutButtonText}>Logout</Text>
       </TouchableOpacity>

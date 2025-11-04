@@ -8,14 +8,14 @@ const HotelDetailsScreen = ({ route, navigation }) => {
   const [reviews, setReviews] = useState([
     {
       id: '1',
-      userName: 'John Doe',
+      userName: 'John shepo',
       rating: 5,
       comment: 'Amazing hotel with great service! The beach view was spectacular.',
       date: '2024-01-15'
     },
     {
       id: '2',
-      userName: 'Jane Smith',
+      userName: 'ronny zulu',
       rating: 4,
       comment: 'Beautiful location and friendly staff. Would definitely stay again!',
       date: '2024-01-10'
@@ -97,7 +97,7 @@ const HotelDetailsScreen = ({ route, navigation }) => {
             ))}
           </View>
 
-          {/* Reviews Section */}
+          {}
           <View style={styles.reviewsSection}>
             <View style={styles.reviewsHeader}>
               <Text style={styles.sectionTitle}>Guest Reviews</Text>
@@ -135,7 +135,7 @@ const HotelDetailsScreen = ({ route, navigation }) => {
         </TouchableOpacity>
       </View>
 
-      {/* Add Review Modal */}
+      {}
       <Modal visible={showReviewModal} animationType="slide" transparent>
         <View style={styles.modalContainer}>
           <View style={styles.modalContent}>
